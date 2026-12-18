@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #0b0d10;
+  --bg-surface: #12151b;
+  --bg-elevated: #181c24;
+  --border-hairline: #252a34;
+  --text-primary: #f3f5f8;
+  --text-secondary: #9ba3b0;
+  --text-muted: #677080;
+  --accent-signal: #ff5a1f;
+  --accent-signal-hover: #ff713d;
+  --status-matched: #10b981;
+  --status-hitl: #f59e0b;
+  --status-quarantine: #ef4444;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-mono-tabular {
+  font-family: var(--font-geist-mono), ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* React Flow dark theme overrides */
+.react-flow__node {
+  font-family: var(--font-geist-mono), monospace;
+}
+.react-flow__attribution {
+  display: none;
+}
