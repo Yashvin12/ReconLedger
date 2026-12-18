@@ -1,0 +1,222 @@
+[
+  {
+    "doc_id": "MSA-VND-ACME-2026",
+    "vendor_code": "VND-ACME",
+    "title": "Master Supply Agreement - Acme Industrial Supply Co. (2026)",
+    "effective_date": "2026-01-01",
+    "expiration_date": "2026-12-31",
+    "total_pages": 6,
+    "sections": [
+      {
+        "section_id": "1.0",
+        "parent_section_id": null,
+        "title": "Scope, Definitions & Order Precedence",
+        "page_start": 1,
+        "page_end": 1,
+        "has_tables": false,
+        "summary": "Governs industrial raw material purchases, PO precedence, and 30-day Net payment terms.",
+        "full_text": "Section 1.0 Scope and Payment Terms. This Master Supply Agreement governs all Purchase Orders issued by Buyer to Acme Industrial Supply Co. (VND-ACME). Standard payment terms are Net 30 calendar days from receipt of an undisputed invoice. In the event of conflict between an invoice and a countersigned Purchase Order, the Purchase Order unit price prevails unless modified by an Exhibit."
+      },
+      {
+        "section_id": "2.1",
+        "parent_section_id": null,
+        "title": "Unit Pricing, Raw Material Tolerance & Price Locks",
+        "page_start": 2,
+        "page_end": 2,
+        "has_tables": true,
+        "summary": "Establishes +/- 1.5% or $25 unit price variance tolerance for alloy surcharge fluctuations.",
+        "full_text": "Section 2.1 Raw Material Pricing Tolerance. Unit prices for SKU-101A, SKU-102B, and SKU-103C are locked quarterly. Minor steel mill weight variance up to 1.5% or $25.00 per line item total is automatically permitted. Any unit price drift exceeding $25.00 requires formal PO amendment or Controller Maker-Checker approval prior to ledger posting."
+      },
+      {
+        "section_id": "3.2",
+        "parent_section_id": null,
+        "title": "Freight & Fuel Surcharge Waiver Threshold",
+        "page_start": 3,
+        "page_end": 4,
+        "has_tables": true,
+        "summary": "Waives all inbound freight and fuel surcharges on single Purchase Orders exceeding $15,000.00 subtotal.",
+        "full_text": "Section 3.2 Freight and Fuel Surcharge Waiver. For any single Purchase Order with merchandise subtotal greater than or equal to $15,000.00 USD, Vendor expressly WAIVES 100% of inbound freight, liftgate, and diesel fuel surcharges. For orders under $15,000.00, standard ground freight is capped at $185.00 unless expedited air shipping was authorized in writing on the PO."
+      },
+      {
+        "section_id": "4.2",
+        "parent_section_id": null,
+        "title": "Quarterly Volume Rebate Schedule",
+        "page_start": 5,
+        "page_end": 6,
+        "has_tables": true,
+        "summary": "Grants a 3.0% retroactive volume rebate credit when cumulative quarterly spend exceeds $50,000.",
+        "full_text": "Section 4.2 Quarterly Volume Rebate Table.\nTier 1: $0 - $24,999.99 quarterly spend -> 0.0% rebate.\nTier 2: $25,000 - $49,999.99 quarterly spend -> 1.5% rebate credit.\nTier 3: $50,000+ quarterly spend -> 3.0% rebate credit posted to GL 4900-REBATE-CREDIT.\nRebate credits must be deducted on qualifying milestone invoices or issued as a credit memo."
+      }
+    ]
+  },
+  {
+    "doc_id": "MSA-VND-APEX-2026",
+    "vendor_code": "VND-APEX",
+    "title": "Enterprise Hardware & Cloud MSA - Apex Cloud Systems (2026)",
+    "effective_date": "2026-01-01",
+    "expiration_date": "2027-12-31",
+    "total_pages": 6,
+    "sections": [
+      {
+        "section_id": "1.0",
+        "parent_section_id": null,
+        "title": "Enterprise Hardware Ordering & Net 45 Terms",
+        "page_start": 1,
+        "page_end": 1,
+        "has_tables": false,
+        "summary": "Net 45 terms; hardware SKUs require serial-level GRN verification.",
+        "full_text": "Section 1.0 Ordering and Inspection. Payment terms are Net 45 days. All physical server and switch shipments (SKU-201X, SKU-202Y) require completed Goods Receipt Note (GRN) verification before invoice approval. Short-shipped quantities may not be billed ahead of delivery."
+      },
+      {
+        "section_id": "2.4",
+        "parent_section_id": null,
+        "title": "Prohibition of Unapproved Freight & Expedite Fees",
+        "page_start": 2,
+        "page_end": 3,
+        "has_tables": false,
+        "summary": "All freight, white-glove, and expedite fees are included in unit prices ($0 freight allowed).",
+        "full_text": "Section 2.4 Zero Freight Policy. All hardware prices include DDP destination freight and transit insurance. Vendor SHALL NOT bill separate freight, handling, or fuel surcharges ($0.00 allowed) unless a written VP Operations addendum is referenced on the Purchase Order."
+      },
+      {
+        "section_id": "3.1",
+        "parent_section_id": null,
+        "title": "Sales Tax Exemption for Resale / Data Center Hardware",
+        "page_start": 4,
+        "page_end": 5,
+        "has_tables": true,
+        "summary": "Hardware SKUs SKU-201X and SKU-202Y are tax-exempt (0.0% tax); SKU-203Z support is taxable at 8.0%.",
+        "full_text": "Section 3.1 Tax Schedule. Buyer holds valid Data Center Equipment Exemption Certificate #TX-DC-9921. Accordingly, SKU-201X (Storage Node) and SKU-202Y (ToR Switch) MUST be billed at 0.00% sales tax. Only SKU-203Z (Software Support License) is subject to standard 8.00% tax."
+      },
+      {
+        "section_id": "4.0",
+        "parent_section_id": null,
+        "title": "Annual Support Uplift Cap",
+        "page_start": 6,
+        "page_end": 6,
+        "has_tables": false,
+        "summary": "Caps annual maintenance renewals at max 3% YoY increase.",
+        "full_text": "Section 4.0 Maintenance Uplift Cap. Renewal pricing for SKU-203Z shall not increase by more than 3.0% over the prior term baseline of $450.00 without executive sign-off."
+      }
+    ]
+  },
+  {
+    "doc_id": "MSA-VND-NORTH-2026",
+    "vendor_code": "VND-NORTH",
+    "title": "Global Packaging & Cross-Border Logistics MSA - NorthStar (2026)",
+    "effective_date": "2026-01-01",
+    "expiration_date": "2026-12-31",
+    "total_pages": 6,
+    "sections": [
+      {
+        "section_id": "1.0",
+        "parent_section_id": null,
+        "title": "Cross-Border Scope & EUR/USD FX Rate Lock",
+        "page_start": 1,
+        "page_end": 2,
+        "has_tables": true,
+        "summary": "Invoices denominated in EUR must use the PO issue-date ECB closing rate (1.0850 USD/EUR).",
+        "full_text": "Section 1.0 Foreign Exchange Rate Lock. NorthStar Logistics (VND-NORTH) bills in EUR. For reconciliation and USD ledger posting, invoices must apply the contracted ECB Reference Rate locked on the Purchase Order issue date (baseline 1.0850 USD per EUR). Invoices applying spot rates deviating by more than 0.5% must be flagged for Treasury/Controller FX variance review."
+      },
+      {
+        "section_id": "2.2",
+        "parent_section_id": null,
+        "title": "Damaged Goods & Pallet Allowance Policy",
+        "page_start": 3,
+        "page_end": 4,
+        "has_tables": false,
+        "summary": "Damaged units recorded on GRN must be deducted from invoice payment; 1.5% minor scuffing allowance.",
+        "full_text": "Section 2.2 Damaged Delivery Deductions. If Warehouse Goods Receipt records damaged_qty > 0, Buyer shall only pay for net undamaged accepted units (received_qty - damaged_qty). Vendor must issue a credit memo for rejected damaged goods."
+      },
+      {
+        "section_id": "3.4",
+        "parent_section_id": null,
+        "title": "Contracted Diesel Fuel Index Surcharge Table",
+        "page_start": 5,
+        "page_end": 6,
+        "has_tables": true,
+        "summary": "Caps European freight fuel surcharge at flat EUR 95.00 per shipment.",
+        "full_text": "Section 3.4 Freight Surcharge Matrix. Standard pallet freight is capped at EUR 95.00 per PO regardless of carrier diesel surcharges. Any freight line exceeding EUR 95.00 requires prior Logistics Director approval."
+      }
+    ]
+  },
+  {
+    "doc_id": "MSA-VND-VECT-2026",
+    "vendor_code": "VND-VECT",
+    "title": "Precision Manufacturing Component MSA - Vector Components (2026)",
+    "effective_date": "2026-01-01",
+    "expiration_date": "2026-12-31",
+    "total_pages": 6,
+    "sections": [
+      {
+        "section_id": "1.0",
+        "parent_section_id": null,
+        "title": "Net 60 Terms & PO Validity Window",
+        "page_start": 1,
+        "page_end": 2,
+        "has_tables": false,
+        "summary": "Net 60 payment terms; POs expire 90 days from issuance unless extended.",
+        "full_text": "Section 1.0 Payment Terms and PO Expiration. Payment terms are Net 60. Every Purchase Order remains valid for 90 calendar days from issued_at date. Invoices submitted against an EXPIRED Purchase Order must be routed to Controller HITL review and cannot auto-post."
+      },
+      {
+        "section_id": "2.1",
+        "parent_section_id": null,
+        "title": "Exhibit A Price Lock & Tiered Bulk Discount",
+        "page_start": 3,
+        "page_end": 4,
+        "has_tables": true,
+        "summary": "Orders >= 100 units of any single SKU receive an automatic 5.0% unit price discount.",
+        "full_text": "Section 2.1 Bulk Tiered Discount (Exhibit A). When a single PO line orders 100 or more units of SKU-401M, SKU-402N, or SKU-403K, Vendor must apply a 5.0% unit price discount. Failure to reflect the 5.0% discount on the invoice creates a recoverable rebate variance."
+      },
+      {
+        "section_id": "3.0",
+        "parent_section_id": null,
+        "title": "Duplicate Billing Prohibition & Audit Rights",
+        "page_start": 5,
+        "page_end": 6,
+        "has_tables": false,
+        "summary": "Duplicate invoice numbers or double-billed POs are immediately rejected.",
+        "full_text": "Section 3.0 Duplicate Billing Controls. Vendor shall assign globally unique invoice numbers. Resubmission of an already-paid or previously ingested invoice number/PO combination is rejected under SOX AP controls."
+      }
+    ]
+  },
+  {
+    "doc_id": "MSA-VND-SOLAR-2026",
+    "vendor_code": "VND-SOLAR",
+    "title": "Facility & Cleanroom Calibration MSA - Solstice Services (2026)",
+    "effective_date": "2026-01-01",
+    "expiration_date": "2026-12-31",
+    "total_pages": 6,
+    "sections": [
+      {
+        "section_id": "1.0",
+        "parent_section_id": null,
+        "title": "Service Retainer & Early Pay Discount (2/10 Net 30)",
+        "page_start": 1,
+        "page_end": 2,
+        "has_tables": false,
+        "summary": "Net 30 with optional 2% discount if settled within 10 days.",
+        "full_text": "Section 1.0 Service Payment Terms. Standard terms are Net 30 (2/10 Net 30 eligible). Calibration certificates must accompany GRN service sign-off."
+      },
+      {
+        "section_id": "2.3",
+        "parent_section_id": null,
+        "title": "Emergency Callout & Travel Surcharge Cap",
+        "page_start": 3,
+        "page_end": 4,
+        "has_tables": true,
+        "summary": "Scheduled visits incur $0 travel fee; pre-approved emergency callouts capped at $350.",
+        "full_text": "Section 2.3 Travel and Emergency Surcharge Policy. Scheduled preventive calibration visits incur $0.00 trip/freight surcharge. Only emergency off-hours callouts explicitly flagged on the PO may bill a flat $350.00 mobilization fee."
+      },
+      {
+        "section_id": "3.1",
+        "parent_section_id": null,
+        "title": "Taxability of Lab Calibration Services",
+        "page_start": 5,
+        "page_end": 6,
+        "has_tables": false,
+        "summary": "Service labor is taxed at standard 8.00% municipal rate unless exempt.",
+        "full_text": "Section 3.1 Service Tax Rate. Lab calibration and HVAC inspection services are subject to 8.00% combined state/local sales tax."
+      }
+    ]
+  }
+]
