@@ -1,0 +1,81 @@
+name: ReconLedger AI CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test-and-eval-gate:
+    runs-on: ubuntu-latest
+
+    services:
+      postgres:
+        image: paradedb/paradedb:latest
+        env:
+          POSTGRES_USER: recon
+          POSTGRES_PASSWORD: recon_dev_pass
+          POSTGRES_DB: reconledger
+        ports:
+          - 55432:5432
+        options: >-
+          --health-cmd="pg_isready -U recon -d reconledger"
+          --health-interval=5s
+          --health-timeout=5s
+          --health-retries=12
+
+      redis:
+        image: redis:7-alpine
+        ports:
+          - 6379:6379
+        options: >-
+          --health-cmd="redis-cli ping"
+          --health-interval=5s
+          --health-timeout=3s
+          --health-retries=10
+
+    env:
+      APP_ENV: test
+      DATABASE_URL: postgresql+psycopg://recon:recon_dev_pass@localhost:55432/reconledger
+      DATABASE_SYNC_URL: postgresql://recon:recon_dev_pass@localhost:55432/reconledger
+      ERP_READONLY_DATABASE_URL: postgresql://erp_readonly:erp_readonly_pass@localhost:55432/reconledger
+      REDIS_URL: redis://localhost:6379/0
+      LITELLM_MODE: mock
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -e ".[dev]"
+
+      - name: Lint with Ruff
+        run: ruff check apps packages evals tests
+
+      - name: Initialize DB role, migrate, and seed corpus
+        run: |
+          PGPASSWORD=recon_dev_pass psql -h localhost -p 55432 -U recon -d reconledger -f infra/postgres/init.sql
+          alembic upgrade head
+          python evals/seed_corpus.py --load-db
+
+      - name: Run Unit, Integration, and Chaos Tests
+        run: pytest tests/unit tests/integration tests/chaos -v
+
+      - name: Run Eval Regression Gate
+        run: python evals/run_eval.py --limit 150 --gate
+
+      - name: Verify Next.js Production Build
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: |
+          cd apps/web
+          npm ci || npm install
+          npm run build

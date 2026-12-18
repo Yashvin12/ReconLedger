@@ -1,0 +1,55 @@
+{
+  "packet_count": 150,
+  "extraction_accuracy": 1.0,
+  "zero_hallucinated_math_rate": 0.9933,
+  "hitl_gate_accuracy": 0.9933,
+  "injection_detection_rate": 1.0,
+  "injection_false_positive_rate": 0.0,
+  "citation_grounding_rate": 1.0,
+  "pipeline_p50_latency_ms": 111.46,
+  "model_routing_costs": {
+    "slm_only_total_usd": 0.068688,
+    "tiered_router_total_usd": 1.149202,
+    "frontier_only_total_usd": 1.56375,
+    "tiered_per_invoice_usd": 0.007661,
+    "frontier_per_invoice_usd": 0.010425,
+    "cost_savings_vs_frontier_pct": 26.51
+  },
+  "retrieval_ablation": {
+    "query_count": 150,
+    "strategies": {
+      "dense_only": {
+        "recall_at_5": 0.7267,
+        "precision_at_5": 0.2773,
+        "mrr": 0.8639,
+        "ndcg_at_10": 0.7,
+        "p50_latency_ms": 1.75,
+        "p95_latency_ms": 2.28
+      },
+      "bm25_only": {
+        "recall_at_5": 0.8,
+        "precision_at_5": 0.3067,
+        "mrr": 0.84,
+        "ndcg_at_10": 0.7427,
+        "p50_latency_ms": 2.0,
+        "p95_latency_ms": 3.83
+      },
+      "hybrid_rerank": {
+        "recall_at_5": 0.85,
+        "precision_at_5": 0.3267,
+        "mrr": 0.763,
+        "ndcg_at_10": 0.7361,
+        "p50_latency_ms": 4.82,
+        "p95_latency_ms": 7.67
+      },
+      "dynamic_router": {
+        "recall_at_5": 0.8433,
+        "precision_at_5": 0.3329,
+        "mrr": 0.8036,
+        "ndcg_at_10": 0.7618,
+        "p50_latency_ms": 35.33,
+        "p95_latency_ms": 42.07
+      }
+    }
+  }
+}
