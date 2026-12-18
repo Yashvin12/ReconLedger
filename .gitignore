@@ -1,0 +1,26 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+dist/
+build/
+
+# Node / Next.js
+node_modules/
+apps/web/.next/
+apps/web/out/
+
+# Environment & Secrets
+.env
+.env.local
+
+# Generated large binaries / runtime data (keep corpus scripts tracked, ignore temp runtime uploads)
+data/
+*.log
+
+# Local IDE / agent tooling
+.agents/
